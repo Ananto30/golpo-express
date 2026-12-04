@@ -21,7 +21,7 @@
     "googleapis": "^189.0.0",
     "jsonwebtoken": "^9.0.3",
     "link-preview-js": "^5.0.1",
-    "mongoose": "^9.12.1",
+    "mongoose": "^9.12.2",
     "morgan": "^1.12.1",
     "socket.io": "^4.8.4"
   },
